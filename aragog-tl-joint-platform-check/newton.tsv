@@ -1,0 +1,39 @@
+Case	Controls	Status	yr	Wall s	CPU s	Steps	Newton	Error test	J	|ΔT| K	|ΔΦ|	|ΔQ| J	|ΔF| W/m²
+Lookup	Published	end	1	11.87	11.67	767	30	8	43	6.42e-06	0	0	0
+Lookup	Strict	limit	1	300	277.24	1474	1428	1	1430				
+Lookup	Reference	end	1	31.07	30.50	4917	0	1	83				
+Lookup	0.1 only	end	1	8.77	8.59	538	31	1	40	8.351e-06	0	0	0
+Lookup	Fresh J	probe	1	68.53	67.01	306	121	1	427				
+Solid TOML	Published	end	1	3.02	2.99	384	0	2	8	6.098e-05	2.407e-10	2.212e+05	1.93e-17
+Solid TOML	Strict	end	1	4.42	4.13	383	0	2	9	6.104e-05	2.412e-10	2.232e+05	1.952e-17
+Solid TOML	Reference	end	1	18.11	17.66	3168	0	3	54				
+Solid CFG	Published	end	1	8.53	3.26	384	0	2	8	6.098e-05	2.407e-10	2.212e+05	1.93e-17
+Solid CFG	Strict	end	1	8.73	3.78	383	0	2	9	6.104e-05	2.412e-10	2.232e+05	1.952e-17
+Solid CFG	Reference	end	1	17.88	17.38	3168	0	3	54				
+Mixed CFG	Published	end	1	3.29	3.17	398	5	7	11	4.134e-06	3.276e-05	0	0
+Mixed CFG	Strict	end	1	15.65	15.42	829	80	11	88	8.134e-06	1.334e-06	0	0
+Mixed CFG	Reference	end	1	29.29	28.83	6645	0	17	110				
+Mass mesh	Published	end	100	26.37	26.04	4241	0	53	76				
+Mass mesh	Strict	limit	100	300	118.36	1424	553	9	569				
+Mass mesh	Reference	limit	100	300	290.53	45369	262	98	970				
+Radius mesh	Published	end	100	42.55	38.54	4450	0	63	80				
+Radius mesh	Strict	limit	100	300	121.14	1736	617	12	633				
+Radius mesh	Reference	limit	100	300	263.57	38425	259	71	851				
+Rheology off	Published	end	10.0	8.59	7.67	1664	0	14	30	0.0001265	6.442e-12	6.399e+09	5.593e-14
+Rheology off	Strict	end	10.0	9.24	9.07	1658	0	14	35	0.0001282	6.714e-12	6.263e+09	5.474e-14
+Rheology off	Reference	end	10.0	59.05	56.71	16813	0	21	281				
+Rheology on	Published	end	10.0	16.20	15.96	1529	0	12	27				
+Rheology on	Strict	end	10.0	20.48	20.13	1513	0	13	32				
+Rheology on	Reference	limit	10.0	300	101.36	10240	0	16	172				
+Energy balance	Published	end	1000	43.08	42.34	7657	1	79	135				
+Energy balance	Strict	limit	1000	300	293.23	2272	1953	13	1954				
+Energy balance	Reference	limit	1000	300	267.70	37869	525	16	1043				
+Quasi steady	Published	end	1000	25.77	25.15	7758	0	80	135				
+Quasi steady	Strict	end	1000	155.18	152.23	11172	5540	87	5629				
+Quasi steady	Reference	limit	1000	300	286.20	82184	1580	88	2599				
+First run	Published	interrupted	10000	1.10	0.80	0	0	0	0				
+First run	Strict	not run											
+First run	Reference	not run											
+Yield	Published	end	10.0	14.73	14.52	1558	0	14	27				
+Yield	Strict	end	10.0	20.76	20.44	1576	0	14	33				
+Yield	Reference	interrupted	10.0	241.72	47.25	4386	0	10	74				
